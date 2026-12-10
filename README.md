@@ -1,8 +1,12 @@
 # CTR Hours Estimator
 
-ZeroFlagLabs | Windows desktop application | v2.0.4
+ZeroFlagLabs | Windows desktop application | v2.0.5
 
 Estimate project engineering hours and full-time equivalent (FTE) headcount using task quantities, hours per task and other hours. Version 2.0.0 modernises the original v1.0–v1.1 application without changing its calculation equations.
+
+## v2.0.5 dialogue colour maintenance
+
+Application-owned dialogues now use the approved pale blue-grey background, white content panels and matching blue tab palette. Existing geometry, controls, calculation methods and reference data are unchanged.
 
 ## v2.0.4 dialogue consistency maintenance
 
